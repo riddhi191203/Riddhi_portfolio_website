@@ -1,125 +1,55 @@
 import { useState } from "react";
 import { motion } from "motion/react";
-import { Search, Cpu, Terminal, Database, Code, Globe, Settings, Network } from "lucide-react";
 import { resumeData } from "../data/resumeData";
+import SectionHeading from "./SectionHeading";
+import { notes, usage } from "../data/skillUsage";
+
+const row = { hidden: {}, shown: { transition: { staggerChildren: 0.05 } } };
+// Chips start scattered and fly into place. The offsets are fixed per position.
+const chip = {
+  hidden: (i: number) => ({ opacity: 0, x: ((i * 137) % 420) - 210, y: ((i * 89) % 180) - 90, rotate: ((i * 67) % 120) - 60 }),
+  shown: { opacity: 1, x: 0, y: 0, rotate: 0, transition: { type: "spring" as const, stiffness: 110, damping: 14 } },
+};
+const title = { hidden: { opacity: 0, x: -24 }, shown: { opacity: 1, x: 0 } };
+const line = { hidden: { scaleX: 0 }, shown: { scaleX: 1, transition: { duration: 0.8 } } };
 
 export default function Skills() {
-  const { skills } = resumeData;
-  const [searchQuery, setSearchQuery] = useState("");
-
-  const getCategoryIcon = (category: string) => {
-    switch (category.toLowerCase()) {
-      case "languages":
-        return <Code className="h-4 w-4 text-blue-400" />;
-      case "frontend":
-        return <Globe className="h-4 w-4 text-cyan-400" />;
-      case "backend":
-        return <Terminal className="h-4 w-4 text-indigo-400" />;
-      case "databases":
-        return <Database className="h-4 w-4 text-cyan-400" />;
-      case "ai / ml technologies":
-        return <Cpu className="h-4 w-4 text-purple-400" />;
-      case "developer tools":
-        return <Settings className="h-4 w-4 text-blue-300" />;
-      case "cloud & devops":
-        return <Network className="h-4 w-4 text-indigo-300" />;
-      default:
-        return <Cpu className="h-4 w-4 text-slate-400" />;
-    }
-  };
+  const [picked, setPicked] = useState("React.js (v19)");
+  const found = usage[picked] ?? [];
 
   return (
-    <section id="skills" className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
-      <motion.div
-        initial={{ opacity: 0, y: 24 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.25 }}
-        transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
-        className="mb-12 flex flex-col justify-between gap-6 border-b border-white/10 pb-8 md:flex-row md:items-end"
-      >
-        <div className="space-y-2">
-          <div className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-cyan-300" />
-            <span className="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-200">
-              Technical Stack & Specializations
-            </span>
-          </div>
-          <h2 className="text-4xl font-black tracking-[-0.04em] text-white sm:text-6xl">
-            Skills that ship products
-          </h2>
-          <p className="max-w-2xl text-sm leading-7 text-slate-400">
-            Search the stack or scan by category. Every item supports the live AI products in this portfolio.
-          </p>
-        </div>
+    <section id="skills" className="shell overflow-x-clip py-20">
+      <SectionHeading eyebrow="Skills" title="What I work with" text="Pick any skill to see where I have used it." />
 
-        <div id="skills-search" className="relative w-full max-w-xs">
-          <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
-            <Search className="h-4 w-4 text-white/30" />
-          </div>
-          <input
-            id="skills-search-input"
-            type="text"
-            placeholder="Query stack (e.g., JWT, C++)"
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full rounded-2xl border border-white/10 bg-white/[0.055] py-3 pl-10 pr-4 text-sm text-white shadow-[0_18px_50px_rgba(2,6,23,0.18)] backdrop-blur-xl transition-all placeholder:text-white/30 focus:border-cyan-300/50 focus:outline-none focus:ring-2 focus:ring-cyan-300/20"
-          />
-        </div>
-      </motion.div>
-
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
-        {skills.map((group, index) => {
-          const filteredItems = group.skills.filter((skill) =>
-            skill.toLowerCase().includes(searchQuery.toLowerCase())
-          );
-
-          const isCategoryMatch = group.category.toLowerCase().includes(searchQuery.toLowerCase());
-          const displaySkills = isCategoryMatch ? group.skills : filteredItems;
-
-          if (displaySkills.length === 0) return null;
-
-          return (
-            <motion.div
-              id={`skills-card-${group.category.replace(/[^a-zA-Z0-9]/g, "")}`}
-              key={group.category}
-              layout
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ delay: index * 0.04, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-              whileHover={{ y: -6 }}
-              className="group min-h-[210px] rounded-[1.75rem] border border-white/10 bg-white/[0.045] p-5 shadow-[0_20px_70px_rgba(2,6,23,0.2)] backdrop-blur-2xl transition-colors duration-300 hover:border-cyan-300/25 sm:p-6"
-            >
-              <div className="mb-5 flex items-center gap-3 border-b border-white/10 pb-4">
-                <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-2 shadow-inner transition-colors group-hover:border-cyan-300/25">
-                  {getCategoryIcon(group.category)}
-                </div>
-                <h3 className="text-sm font-black text-white">
-                  {group.category}
-                </h3>
-              </div>
-
-              <div id={`skills-list-${group.category.replace(/[^a-zA-Z0-9]/g, "")}`} className="flex flex-wrap gap-2">
-                {displaySkills.map((skill) => {
-                  const isHighlighted = searchQuery !== "" && skill.toLowerCase().includes(searchQuery.toLowerCase());
-                  return (
-                    <span
-                      key={skill}
-                      className={`font-mono text-[11px] rounded px-2.5 py-1 border transition-all ${
-                        isHighlighted
-                          ? "border-cyan-300 bg-cyan-300/20 font-bold text-white shadow-[0_0_18px_rgba(34,211,238,0.35)]"
-                          : "border-white/10 bg-slate-950/45 text-white/70 hover:border-cyan-300/25 hover:text-white"
-                      }`}
-                    >
-                      {skill}
-                    </span>
-                  );
-                })}
-              </div>
-            </motion.div>
-          );
-        })}
+      <div role="status" className="mb-6 flex flex-wrap items-center gap-2 rounded-2xl border border-accent/30 bg-accent/5 px-5 py-4 font-mono text-sm">
+        <span className="text-accent">{picked}</span>
+        <span className="text-muted">{found.length ? "is used in" : notes[picked] ?? "is part of my toolkit, outside the projects shown here."}</span>
+        {found.map((title) => (
+          <motion.a key={picked + title} href="#projects" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="rounded-full bg-accent-2/20 px-3 py-1 text-xs text-ivory hover:bg-accent-2/40">{title}</motion.a>
+        ))}
       </div>
+
+      <dl className="border-t border-line">
+        {resumeData.skills.map((group) => (
+          <motion.div key={group.category} variants={row} initial="hidden" whileInView="shown" viewport={{ once: true, amount: 0.6 }} className="relative grid gap-3 py-5 md:grid-cols-[14rem_1fr]">
+            <motion.dt variants={title} className="font-display text-2xl">{group.category}</motion.dt>
+            <dd className="flex flex-wrap gap-2">
+              {group.skills.map((skill, i) => (
+                <motion.button key={skill} custom={i} variants={chip} onClick={() => setPicked(skill)} aria-pressed={picked === skill} whileHover={{ y: -4 }} whileTap={{ scale: 0.92 }} className={`relative isolate cursor-pointer rounded-full border px-3 py-1.5 text-xs transition-colors duration-300 ${picked === skill ? "border-transparent font-semibold text-ink" : "border-accent-2/50 text-ivory hover:border-accent hover:shadow-[0_0_18px_-4px_#67e8f9]"}`}>
+                  {picked === skill && (
+                    <>
+                      <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }} className="absolute -inset-px -z-10 rounded-full bg-accent shadow-[0_0_24px_-4px_#67e8f9]" />
+                      <motion.span aria-hidden initial={{ scale: 1, opacity: 0.9 }} animate={{ scale: 1.9, opacity: 0 }} transition={{ duration: 0.7 }} className="pointer-events-none absolute inset-0 rounded-full border-2 border-accent" />
+                    </>
+                  )}
+                  {skill}
+                </motion.button>
+              ))}
+            </dd>
+            <motion.span aria-hidden variants={line} className="absolute inset-x-0 bottom-0 h-px origin-left bg-line" />
+          </motion.div>
+        ))}
+      </dl>
     </section>
   );
 }
