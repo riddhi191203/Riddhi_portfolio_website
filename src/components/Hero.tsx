@@ -65,7 +65,7 @@ export default function Hero({ onOpenResume }: { onOpenResume: () => void }) {
             {numbers.map(([value, label]) => (
               <div key={label} className="flex flex-col-reverse bg-ink p-5">
                 <dt className="mt-1 text-xs leading-5 text-muted">{label}</dt>
-                <dd className="font-display text-4xl font-bold text-accent"><CountUp value={value} /></dd>
+                <dd className="font-display text-3xl font-bold text-accent sm:text-4xl"><CountUp value={value} /></dd>
               </div>
             ))}
           </dl>
