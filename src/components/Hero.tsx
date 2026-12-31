@@ -9,8 +9,8 @@ import Tilt from "./Tilt";
 const roles = ["production SaaS", "secure APIs", "AI products", "cloud pipelines"];
 
 const numbers = [
-  ["330+", "commits to Vayon since Aug 2026"],
-  ["1,400+", "API endpoints on the platform I build"],
+  ["23", "pull requests merged at Vayon since Aug 2026"],
+  ["1,450+", "API endpoints on the platform I build"],
   ["3", "AI SaaS products of my own, live"],
   ["9.77", "CGPA out of 10"],
 ];

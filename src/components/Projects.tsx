@@ -15,7 +15,7 @@ const about: Record<string, Info> = {
 };
 
 const vayonNumbers = [
-  ["1,400+", "API endpoints"],
+  ["1,450+", "API endpoints"],
   ["345+", "database tables"],
   ["128", "screens"],
 ];

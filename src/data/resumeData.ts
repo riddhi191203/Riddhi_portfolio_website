@@ -77,7 +77,7 @@ export const resumeData: ResumeData = {
   "basics": {
     "name": "RIDDHI JAIN",
     "title": "Full Stack Developer",
-    "summary": "Full stack developer building, securing and deploying production web applications and AI-powered SaaS platforms. Associate Full Stack Developer at Vayon Cloud Private Limited, working with Next.js, React, NestJS, TypeScript, PostgreSQL, Docker and AWS. Built and deployed 3 independent AI SaaS platforms. Microsoft Certified: Azure AI Engineer Associate (AI-102).",
+    "summary": "Full Stack Developer and final-year B.Tech Computer Science (AI) student, graduating 2027, with production experience in Next.js, React, TypeScript, NestJS and PostgreSQL. Implemented subscription billing and manage CI/CD on AWS at Vayon Cloud. Built and deployed 3 AI SaaS apps with Node.js, Express.js, REST APIs and MongoDB.",
     "location": "Udaipur, Rajasthan",
     "phone": "+91 8233615161",
     "email": "riddhijain.rj47@gmail.com",
@@ -98,8 +98,8 @@ export const resumeData: ResumeData = {
       "category": "academic"
     },
     {
-      "metric": "330+ Commits",
-      "context": "Across 13 merged pull requests on the Vayon production platform since August 2026.",
+      "metric": "23 Pull Requests",
+      "context": "Merged on the Vayon production platform since August 2026, out of the team's 40.",
       "category": "shipping"
     },
     {
@@ -137,13 +137,12 @@ export const resumeData: ResumeData = {
         "JWT"
       ],
       "bullets": [
-        "Own full-stack features end to end: 330+ commits across 13 merged pull requests since August 2026, reporting to the CEO and technical leadership.",
-        "Built and manage the CI/CD pipeline and AWS infrastructure: GitHub Actions builds Docker images and deploys to AWS EC2, with automated migrations and nightly backups to S3.",
-        "Built subscription billing with Razorpay seat purchases, GST invoices, receipts and renewal reminders.",
-        "Built multi-currency support and the Revenue Tracker for the finance modules.",
-        "Built the new-user demo project with sample data and guided tours, and fixed audit findings on access rules, validation and mobile layouts.",
-        "Built the company website and extended the internal admin panel with billing, trials and plan limits.",
-        "Shipped script auto-tagging, campaign notes, version history, download logs and an owner activity page."
+        "Implemented subscription billing end to end: 11 API endpoints, seat and storage purchases, GST invoices and daily reminders.",
+        "Added 9-currency support with live conversion and filters, plus a Revenue Tracker table for finance.",
+        "Manage CI/CD: each deploy builds 3 Docker images and ships to AWS EC2; nightly S3 backups are kept for 14 days.",
+        "Set up a new-user demo project and guided tours for 15 modules, and fixed audit findings on access and validation.",
+        "Developed the company website (30+ API routes) and added billing, trials and plan limits to the admin panel.",
+        "Merged 23 of the team's 40 pull requests since August 2026, on a 3-developer team."
       ]
     }
   ],
@@ -167,12 +166,12 @@ export const resumeData: ResumeData = {
       "bullets": [
         "Cloud platform that takes film and media teams through 9 production stages, from the first idea to the final payout.",
         "Modules include a real-time collaborative idea canvas, script editor, call sheets, budgeting and payout tools.",
-        "Multi-tenant architecture with 1,400+ API endpoints, 345+ database tables and 128 screens.",
+        "Multi-tenant architecture with 1,450+ API endpoints, 345+ database tables and 128 screens.",
         "Data is protected by role-based access, PostgreSQL row-level security, server-side encryption and virus scanning of uploads."
       ],
       "highlights": [
         "9 production stages",
-        "1,400+ API endpoints",
+        "1,450+ API endpoints",
         "Built at Vayon Cloud"
       ]
     },
@@ -196,7 +195,7 @@ export const resumeData: ResumeData = {
       "bullets": [
         "AI developer workspace for code review, error solving, refactoring, complexity analysis and code translation across 9 languages.",
         "Side-by-side code diffs, shareable report links, a quality-score analytics dashboard, AI chat and PDF export.",
-        "Strong password rules, emailed one-time reset links, session revocation and rate limiting, covered by automated tests in CI."
+        "Strong password rules, emailed one-time reset links, session revocation and rate limiting, with 31 unit and API tests in CI and 5 end-to-end tests."
       ],
       "highlights": [
         "9 programming languages",
@@ -224,7 +223,7 @@ export const resumeData: ResumeData = {
       "bullets": [
         "Full-stack AI SaaS workspace combining content generation, image processing, resume analysis and community sharing.",
         "Article writer, blog title generator and resume review on the Groq API, plus image generation and background removal.",
-        "Content Studio with project history, search, editing and PDF export, a Prompt Lab, and light and dark themes."
+        "Content Studio with project history, search, editing and PDF export, a Prompt Lab, and light and dark themes, with 27 automated tests."
       ],
       "highlights": [
         "4 integrated modules",
@@ -272,8 +271,7 @@ export const resumeData: ResumeData = {
         "JavaScript (ES6+)",
         "TypeScript",
         "Python",
-        "SQL",
-        "C++"
+        "SQL"
       ]
     },
     {
@@ -286,7 +284,10 @@ export const resumeData: ResumeData = {
         "Tailwind CSS",
         "Zod",
         "HTML5",
-        "CSS3"
+        "CSS3",
+        "Vite",
+        "React Flow",
+        "Responsive Design"
       ]
     },
     {
@@ -309,7 +310,8 @@ export const resumeData: ResumeData = {
         "MongoDB",
         "Drizzle ORM",
         "Redis",
-        "Supabase"
+        "Supabase",
+        "Row-Level Security"
       ]
     },
     {
@@ -321,7 +323,9 @@ export const resumeData: ResumeData = {
         "Jest",
         "Biome",
         "ESLint",
-        "Playwright"
+        "Playwright",
+        "Supertest",
+        "Unit Testing"
       ]
     },
     {
@@ -332,7 +336,8 @@ export const resumeData: ResumeData = {
         "GitHub Actions (CI/CD)",
         "Vercel",
         "Render",
-        "Microsoft Azure"
+        "Microsoft Azure",
+        "Docker Compose"
       ]
     },
     {
@@ -342,6 +347,15 @@ export const resumeData: ResumeData = {
         "Prompt Engineering",
         "Server-Side Encryption",
         "Multi-Tenant Architecture"
+      ]
+    },
+    {
+      "category": "CS Fundamentals",
+      "skills": [
+        "Object-Oriented Programming",
+        "DBMS",
+        "Operating Systems",
+        "Computer Networks"
       ]
     }
   ],
@@ -357,7 +371,7 @@ export const resumeData: ResumeData = {
   ],
   "certifications": [
     {
-      "title": "Microsoft Azure AI-102: Azure AI Engineer Associate",
+      "title": "Microsoft Certified: Azure AI Engineer Associate (AI-102)",
       "issuer": "Microsoft",
       "date": "April 2026",
       "url": "https://learn.microsoft.com/api/credentials/share/en-us/riddhijain-7131/3C3C6176E8642823?sharingId=4245B2D6109AE10F"
