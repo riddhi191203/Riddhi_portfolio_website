@@ -1,16 +1,17 @@
-const V = "Vayon", C = "CodeMind AI", Z = "Zenith AI", A = "ATSync AI";
-const all = [V, C, Z, A];
+const V = "Vayon", C = "CodeMind AI", Z = "Zenith AI", A = "ATSync AI", S = "CollabSpace";
+const all = [V, S, C, Z, A];
 const own = [C, Z, A];
+const ownAll = [S, ...own];
 
 // Where each skill is really used, checked against the code of each project.
 export const usage: Record<string, string[]> = {
-  "JavaScript (ES6+)": own, TypeScript: [V], Python: [], SQL: [V, Z], 
-  "React.js (v19)": all, "Next.js": [V], Zustand: [V], "Mantine UI": [V], "Tailwind CSS": all, Zod: [V, Z, A], HTML5: all, CSS3: all, Vite: own, "React Flow": [V], "Responsive Design": all,
-  "Node.js": all, "Express.js": own, NestJS: [V], "REST API Design": all, Swagger: [V], "JWT Authentication": all, "Role-Based Access Control": [V], Razorpay: [V],
-  PostgreSQL: [V, Z], MongoDB: [C, A], "Drizzle ORM": [V], Redis: [V], Supabase: [V], "Row-Level Security": [V],
-  Git: all, GitHub: all, Postman: [], Jest: [V, A], Biome: [V], ESLint: all, Playwright: [C, Z, A], Supertest: [A], "Unit Testing": all,
-  "AWS (EC2, S3)": [V], Docker: [V, A], "GitHub Actions (CI/CD)": all, Vercel: own, Render: own, "Microsoft Azure": [], "Docker Compose": [V, A],
-  "LLM Integration (Groq, Google Gemini)": own, "Prompt Engineering": own, "Server-Side Encryption": [V], "Multi-Tenant Architecture": [V],
+  "JavaScript (ES6+)": own, TypeScript: [V, S], Python: [], SQL: [V, S, Z], 
+  "React.js (v19)": all, "Next.js": [V, S], Zustand: [V, S], "Mantine UI": [V], "Tailwind CSS": all, Zod: [V, S, Z, A], HTML5: all, CSS3: all, Vite: own, "React Flow": [V, S], "Responsive Design": all,
+  "Node.js": all, "Express.js": ownAll, NestJS: [V], "REST API Design": all, Swagger: [V], "JWT Authentication": all, "Role-Based Access Control": [V, S], Razorpay: [V],
+  PostgreSQL: [V, S, Z], MongoDB: [C, A], "Drizzle ORM": [V], Redis: [V], Supabase: [V, S], "Row-Level Security": [V],
+  Git: all, GitHub: all, Postman: [], Jest: [V, A], Biome: [V], ESLint: all, Playwright: [S, C, Z, A], Supertest: [A], "Unit Testing": all,
+  "AWS (EC2, S3)": [V], Docker: [V, A], "GitHub Actions (CI/CD)": all, Vercel: ownAll, Render: ownAll, "Microsoft Azure": [], "Docker Compose": [V, A],
+  "LLM Integration (Groq, Google Gemini)": own, "Prompt Engineering": own, "Server-Side Encryption": [V], "Multi-Tenant Architecture": [V, S],
   "Object-Oriented Programming": [], DBMS: [], "Operating Systems": [], "Computer Networks": [],
 };
 

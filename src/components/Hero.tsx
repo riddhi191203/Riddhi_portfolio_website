@@ -11,7 +11,7 @@ const roles = ["production SaaS", "secure APIs", "AI products", "cloud pipelines
 const numbers = [
   ["23", "pull requests merged at Vayon since Aug 2026"],
   ["1,450+", "API endpoints on the platform I build"],
-  ["3", "AI SaaS products of my own, live"],
+  ["4", "SaaS products of my own, live"],
   ["9.77", "CGPA out of 10"],
 ];
 

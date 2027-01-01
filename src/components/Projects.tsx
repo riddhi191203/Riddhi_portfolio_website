@@ -9,6 +9,7 @@ type Info = { label: string; summary: string; image: string; color: string; poin
 // `points` picks which of the project's bullets fit on its card.
 const about: Record<string, Info> = {
   Vayon: { label: "At work · Film and media production", summary: "The multi-tenant SaaS I build at Vayon Cloud. It takes a production through 9 stages, from the first idea to payouts.", image: "/work/vayon.jpg", color: "#67e8f9", points: [1, 3] },
+  CollabSpace: { label: "Real-time team workspace", summary: "Plan work on boards and timelines, write documents together and chat, with everyone's changes appearing live.", image: "/work/collabspace.jpg", color: "#fcd34d", points: [0, 1, 3] },
   "CodeMind AI": { label: "AI developer workspace", summary: "Reviews, fixes and translates code, and answers questions about a whole project.", image: "/work/codemind.jpg?v=2", color: "#a5b4fc", points: [0, 1, 2] },
   "Zenith AI": { label: "AI creative workspace", summary: "Writes, designs, answers questions about your documents and chains the steps into workflows.", image: "/work/zenith.jpg?v=2", color: "#f0abfc", points: [0, 1, 2] },
   "ATSync AI": { label: "AI career platform", summary: "Checks a resume against a job description, plans interview preparation and tracks applications.", image: "/work/atsync.jpg?v=3", color: "#6ee7b7", points: [1, 2, 3] },
@@ -140,7 +141,7 @@ export default function Projects() {
 
   return (
     <section id="projects" className="shell overflow-x-clip py-20">
-      <SectionHeading eyebrow="Selected work" title="Products in production" text="One platform built with a team at work, and three of my own, designed, built and deployed end to end." />
+      <SectionHeading eyebrow="Selected work" title="Products in production" text="One platform built with a team at work, and four of my own, designed, built and deployed end to end." />
       <div className="lg:grid lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
         <div>
           {resumeData.projects.map((project, index) => (

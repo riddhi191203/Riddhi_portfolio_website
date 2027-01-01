@@ -77,7 +77,7 @@ export const resumeData: ResumeData = {
   "basics": {
     "name": "RIDDHI JAIN",
     "title": "Full Stack Developer",
-    "summary": "Full Stack Developer and final-year B.Tech Computer Science (AI) student, graduating 2027, with production experience in Next.js, React, TypeScript, NestJS and PostgreSQL. Implemented subscription billing and manage CI/CD on AWS at Vayon Cloud. Built and deployed 3 AI SaaS apps with Node.js, Express.js, REST APIs and MongoDB.",
+    "summary": "Full Stack Developer and final-year B.Tech CS (AI) student (2027) working with Next.js, React, TypeScript, NestJS and PostgreSQL. Delivers subscription billing and AWS deployments at Vayon Cloud; launched 4 live SaaS products. Seeking a full-time role.",
     "location": "Udaipur, Rajasthan",
     "phone": "+91 8233615161",
     "email": "riddhijain.rj47@gmail.com",
@@ -88,8 +88,8 @@ export const resumeData: ResumeData = {
   },
   "achievements": [
     {
-      "metric": "3 AI SaaS Platforms",
-      "context": "Zenith AI, CodeMind AI and ATSync AI, each built and deployed independently.",
+      "metric": "4 SaaS Products",
+      "context": "CollabSpace, CodeMind AI, Zenith AI and ATSync AI, each built and deployed independently.",
       "category": "shipping"
     },
     {
@@ -108,8 +108,8 @@ export const resumeData: ResumeData = {
       "category": "user-impact"
     },
     {
-      "metric": "218 Tests",
-      "context": "Automated Jest and Supertest tests on ATSync AI, run by a GitHub Actions pipeline.",
+      "metric": "236 Tests",
+      "context": "Automated backend and frontend tests on ATSync AI, run by a GitHub Actions pipeline.",
       "category": "shipping"
     },
     {
@@ -176,6 +176,38 @@ export const resumeData: ResumeData = {
       ]
     },
     {
+      "title": "CollabSpace",
+      "github": "https://github.com/riddhi191203/collabspace",
+      "demo": "https://collabspace-topaz.vercel.app",
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Express 5",
+        "PostgreSQL",
+        "Prisma",
+        "Socket.IO",
+        "Yjs",
+        "Tailwind CSS",
+        "Zod",
+        "Playwright",
+        "Vitest",
+        "GitHub Actions"
+      ],
+      "bullets": [
+        "Real-time project workspace for teams: Kanban boards, lists, timelines, sprints, documents and messages that update live.",
+        "People edit the same document together with live cursors (Yjs), and offline task edits sync later, with clashes reviewed instead of overwritten.",
+        "Multi-tenant with 4 workspace roles, 138 REST endpoints, 46 data models, 7 automation triggers, 5 custom field types, and GitHub and Google sign-in.",
+        "Redesigned for desktop and phones in light and dark, and covered by 61 unit and integration tests plus 10 end-to-end tests."
+      ],
+      "highlights": [
+        "Live collaboration",
+        "Offline editing",
+        "Automations",
+        "Accessibility scans"
+      ]
+    },
+    {
       "title": "CodeMind AI",
       "github": "https://github.com/riddhi191203/CodeMind-AI",
       "demo": "https://code-mind-ai-rho.vercel.app",
@@ -195,7 +227,7 @@ export const resumeData: ResumeData = {
       "bullets": [
         "AI developer workspace for code review, error solving, refactoring, complexity analysis and code translation across 9 languages.",
         "Upload a project, then search it or ask about it with cited files and lines, alongside side-by-side diffs, shareable reports and a Ctrl+K command menu.",
-        "Email confirmation, one-time reset links, session revocation, daily limits and rate limiting, with 131 unit and API tests in CI and 5 end-to-end tests."
+        "Email confirmation, one-time reset links, session revocation, daily limits and rate limiting across 81 API routes, with 131 unit and API tests in CI and 5 end-to-end tests."
       ],
       "highlights": [
         "9 programming languages",
@@ -225,7 +257,7 @@ export const resumeData: ResumeData = {
         "Playwright"
       ],
       "bullets": [
-        "AI creative workspace for articles, social posts, images, presentations, brand kits and documents, with everything kept together in projects.",
+        "AI creative workspace with 11 AI tools on 80 API routes for articles, social posts, images, presentations, brand kits and documents, with everything kept together in projects.",
         "Multi-step workflows, document answers with page references (Postgres full-text search plus pgvector), and PowerPoint, PDF and ZIP export.",
         "A redesigned interface with a Ctrl+K command menu and light and dark themes, daily AI limits, owner-only data access and 100 automated tests."
       ],
@@ -258,13 +290,13 @@ export const resumeData: ResumeData = {
       "bullets": [
         "AI career platform for resume analysis, ATS scoring, skill gap detection and interview preparation.",
         "Google Gemini pipeline that checks a resume against a job description, quotes the evidence for each requirement and exports a tailored PDF.",
-        "A career workspace with resume versions, an application tracker, remote job search, interview practice and a Telegram bot.",
-        "Fixed a password-reset account-takeover flaw, added ownership checks and rate limiting, and wrote 218 backend tests run in CI."
+        "A 49-route career workspace with resume versions, an application tracker, remote job search, interview practice and a Telegram bot.",
+        "Fixed a password-reset account-takeover flaw, added ownership checks and rate limiting, and wrote 236 automated tests run in CI."
       ],
       "highlights": [
         "ATS scoring",
         "Application tracker",
-        "218 backend tests",
+        "236 tests",
         "Docker and CI"
       ]
     }
@@ -302,6 +334,8 @@ export const resumeData: ResumeData = {
         "Express.js",
         "NestJS",
         "REST API Design",
+        "Socket.IO",
+        "WebSockets",
         "Swagger",
         "JWT Authentication",
         "Role-Based Access Control",
@@ -314,6 +348,8 @@ export const resumeData: ResumeData = {
         "PostgreSQL",
         "MongoDB",
         "Drizzle ORM",
+        "Prisma",
+        "pgvector",
         "Redis",
         "Supabase",
         "Row-Level Security"
@@ -326,6 +362,7 @@ export const resumeData: ResumeData = {
         "GitHub",
         "Postman",
         "Jest",
+        "Vitest",
         "Biome",
         "ESLint",
         "Playwright",
