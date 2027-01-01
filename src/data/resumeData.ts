@@ -108,7 +108,7 @@ export const resumeData: ResumeData = {
       "category": "user-impact"
     },
     {
-      "metric": "86 Tests",
+      "metric": "218 Tests",
       "context": "Automated Jest and Supertest tests on ATSync AI, run by a GitHub Actions pipeline.",
       "category": "shipping"
     },
@@ -194,14 +194,14 @@ export const resumeData: ResumeData = {
       ],
       "bullets": [
         "AI developer workspace for code review, error solving, refactoring, complexity analysis and code translation across 9 languages.",
-        "Side-by-side code diffs, shareable report links, a quality-score analytics dashboard, AI chat and PDF export.",
-        "Strong password rules, emailed one-time reset links, session revocation and rate limiting, with 31 unit and API tests in CI and 5 end-to-end tests."
+        "Upload a project, then search it or ask about it with cited files and lines, alongside side-by-side diffs, shareable reports and a Ctrl+K command menu.",
+        "Email confirmation, one-time reset links, session revocation, daily limits and rate limiting, with 131 unit and API tests in CI and 5 end-to-end tests."
       ],
       "highlights": [
         "9 programming languages",
+        "Project code search",
         "Side-by-side diffs",
-        "Shareable reports",
-        "Score analytics"
+        "Shareable reports"
       ]
     },
     {
@@ -215,21 +215,25 @@ export const resumeData: ResumeData = {
         "Node.js",
         "Express.js",
         "PostgreSQL (Neon)",
-        "JWT",
+        "pgvector",
         "Groq API",
+        "Cloudflare Workers AI",
         "ClipDrop API",
-        "Cloudinary"
+        "Cloudinary",
+        "JWT",
+        "Zod",
+        "Playwright"
       ],
       "bullets": [
-        "Full-stack AI SaaS workspace combining content generation, image processing, resume analysis and community sharing.",
-        "Article writer, blog title generator and resume review on the Groq API, plus image generation and background removal.",
-        "Content Studio with project history, search, editing and PDF export, a Prompt Lab, and light and dark themes, with 27 automated tests."
+        "AI creative workspace for articles, social posts, images, presentations, brand kits and documents, with everything kept together in projects.",
+        "Multi-step workflows, document answers with page references (Postgres full-text search plus pgvector), and PowerPoint, PDF and ZIP export.",
+        "A redesigned interface with a Ctrl+K command menu and light and dark themes, daily AI limits, owner-only data access and 100 automated tests."
       ],
       "highlights": [
-        "4 integrated modules",
-        "Content Studio",
-        "Prompt Lab",
-        "Image tools"
+        "11 tools",
+        "Document Q&A",
+        "Workflows",
+        "PowerPoint export"
       ]
     },
     {
@@ -248,18 +252,19 @@ export const resumeData: ResumeData = {
         "Zod",
         "Puppeteer",
         "Jest",
+        "Playwright",
         "Docker"
       ],
       "bullets": [
         "AI career platform for resume analysis, ATS scoring, skill gap detection and interview preparation.",
-        "Google Gemini pipeline that parses PDF resumes, scores ATS compatibility and builds a preparation roadmap, with tailored resume PDF export.",
-        "Telegram bot that analyses a resume against a job description in chat.",
-        "Fixed a password-reset account-takeover flaw, added ownership checks and rate limiting, and wrote 86 automated tests."
+        "Google Gemini pipeline that checks a resume against a job description, quotes the evidence for each requirement and exports a tailored PDF.",
+        "A career workspace with resume versions, an application tracker, remote job search, interview practice and a Telegram bot.",
+        "Fixed a password-reset account-takeover flaw, added ownership checks and rate limiting, and wrote 218 backend tests run in CI."
       ],
       "highlights": [
         "ATS scoring",
-        "Telegram bot",
-        "86 automated tests",
+        "Application tracker",
+        "218 backend tests",
         "Docker and CI"
       ]
     }

@@ -9,9 +9,9 @@ type Info = { label: string; summary: string; image: string; color: string; poin
 // `points` picks which of the project's bullets fit on its card.
 const about: Record<string, Info> = {
   Vayon: { label: "At work · Film and media production", summary: "The multi-tenant SaaS I build at Vayon Cloud. It takes a production through 9 stages, from the first idea to payouts.", image: "/work/vayon.jpg", color: "#67e8f9", points: [1, 3] },
-  "CodeMind AI": { label: "AI developer workspace", summary: "Reviews, fixes, refactors and translates code, and shows the change as a diff.", image: "/work/codemind.jpg", color: "#a5b4fc", points: [0, 1, 2] },
-  "Zenith AI": { label: "AI content and image studio", summary: "Writes articles, makes images, reviews resumes and keeps everything in one library.", image: "/work/zenith.jpg", color: "#f0abfc", points: [0, 1, 2] },
-  "ATSync AI": { label: "AI career platform", summary: "Scores a resume against a job description and builds an interview plan.", image: "/work/atsync.jpg?v=2", color: "#6ee7b7", points: [1, 2, 3] },
+  "CodeMind AI": { label: "AI developer workspace", summary: "Reviews, fixes and translates code, and answers questions about a whole project.", image: "/work/codemind.jpg?v=2", color: "#a5b4fc", points: [0, 1, 2] },
+  "Zenith AI": { label: "AI creative workspace", summary: "Writes, designs, answers questions about your documents and chains the steps into workflows.", image: "/work/zenith.jpg?v=2", color: "#f0abfc", points: [0, 1, 2] },
+  "ATSync AI": { label: "AI career platform", summary: "Checks a resume against a job description, plans interview preparation and tracks applications.", image: "/work/atsync.jpg?v=3", color: "#6ee7b7", points: [1, 2, 3] },
 };
 
 const vayonNumbers = [

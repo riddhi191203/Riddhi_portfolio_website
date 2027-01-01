@@ -8,7 +8,7 @@ export const usage: Record<string, string[]> = {
   "React.js (v19)": all, "Next.js": [V], Zustand: [V], "Mantine UI": [V], "Tailwind CSS": all, Zod: [V, Z, A], HTML5: all, CSS3: all, Vite: own, "React Flow": [V], "Responsive Design": all,
   "Node.js": all, "Express.js": own, NestJS: [V], "REST API Design": all, Swagger: [V], "JWT Authentication": all, "Role-Based Access Control": [V], Razorpay: [V],
   PostgreSQL: [V, Z], MongoDB: [C, A], "Drizzle ORM": [V], Redis: [V], Supabase: [V], "Row-Level Security": [V],
-  Git: all, GitHub: all, Postman: [], Jest: [V, A], Biome: [V], ESLint: all, Playwright: [C, Z], Supertest: [A], "Unit Testing": all,
+  Git: all, GitHub: all, Postman: [], Jest: [V, A], Biome: [V], ESLint: all, Playwright: [C, Z, A], Supertest: [A], "Unit Testing": all,
   "AWS (EC2, S3)": [V], Docker: [V, A], "GitHub Actions (CI/CD)": all, Vercel: own, Render: own, "Microsoft Azure": [], "Docker Compose": [V, A],
   "LLM Integration (Groq, Google Gemini)": own, "Prompt Engineering": own, "Server-Side Encryption": [V], "Multi-Tenant Architecture": [V],
   "Object-Oriented Programming": [], DBMS: [], "Operating Systems": [], "Computer Networks": [],
